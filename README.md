@@ -36,12 +36,16 @@ Most phone photos of children's drawings have grey paper shadows, desk clutter, 
 ## Free Limits & Privacy Boundaries
 
 - **4 Built-In Sample Drawings × 4 Styles**: Unlimited free preview across all 3 Art Book editions, PDF export, 16 exhibition cards, and 48 keepsakes with zero login.
-- **Custom Uploads & AI Restyles**: 20 free AI credits per visitor IP (no account or credit card required). Non-drawing photos (selfies, screenshots, scenery) are rejected before image generation without using a credit.
+- **Custom Uploads & AI Restyles**: 50 free AI credits per visitor IP (no account or credit card required). Non-drawing photos (selfies, screenshots, scenery) are rejected before image generation without using a credit.
 - **Ordering Status**: Physical custom ordering is not yet open; all previews, shared books, exhibition card downloads, and Art Book PDF exports are free.
 - **Privacy**: Intended for parents and legal guardians aged 18+. Shared book links (`/b/*`) and shared gallery links (`/e/*`) never expose the editable 8-char recovery code, include `noindex, nofollow`, and are disallowed in `robots.txt`. Drawings are never published to a public feed or sold to third parties. See https://kidartbook.com/privacy.
 
-## Guides
+## Print Compatibility & Guides
 
+Exported PDFs (**Museum** `5:7` portrait `175×245mm` and **Journal** `210×210mm` square) can be uploaded directly to **Shutterfly**, **Blurb**, **Mixbook**, **MILK Books**, **PastBook**, or printed at any local print shop.
+
+- [Artkive, Plum Print & Keepy Alternatives (Free No-Subscription Comparison)](https://kidartbook.com/en/guides/artkive-plum-print-keepy-alternatives)
+- [How to Turn Camera-Roll Photos of Kids' Art Into a Printable Book](https://kidartbook.com/en/guides/camera-roll-to-kids-art-book)
 - [How to Make a Kids' Art Book PDF for Free (DIY Alternative to Artkive & Plum Print)](https://kidartbook.com/en/guides/diy-kids-art-book-pdf)
 - [How to Turn a Child's Drawing Into a Keepsake Gift (48 Free Previews)](https://kidartbook.com/en/guides/turn-kids-drawing-into-gifts)
 - [How to Clean Notebook Lines & Shadows Off a Kid's Drawing Photo](https://kidartbook.com/en/guides/clean-kid-drawing-photo)
